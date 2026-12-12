@@ -1,0 +1,6 @@
+target/
+work/
+idx_*/
+stats_out/
+*.class
+*.jar
