@@ -1,0 +1,5 @@
+target/
+work/
+results/
+stats_out/
+*.class
