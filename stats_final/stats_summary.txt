@@ -1,0 +1,26 @@
+valid_tables: 550271
+skipped_malformed_lines: 0
+avg_rows_per_table: 18.2
+median_rows_per_table: 10
+max_rows: 6102
+avg_columns_per_table: 4.38
+median_columns_per_table: 4
+max_columns: 28999
+avg_cells_per_table: 78.97
+avg_null_cells_per_table: 7.21
+avg_missing_grid_cells_per_table: 2.04
+data_columns_total: 2378526
+data_columns_all_null: 23146
+data_columns_indexable: 2355380
+columns_with_1_distinct_value: 128061
+avg_distinct_values_per_column: 10.68
+median_distinct_values_per_column: 6
+postings_stats_computed_on_first_N_tables: 100000
+distinct_values_in_postings_sample: 2410498
+avg_null_ratio_per_data_column: 0.0845
+cell_types: {'WIKILINK': 21324693, 'TEXT': 10465508, 'NUMERIC': 4110246, 'EMPTY': 3929760, 'HEADER': 3044429, 'DATE': 546840, 'LIST': 31002}
+top_20_most_frequent_values_(value, #columns): [('turnout', 51513), ('majority', 45265), ('swing', 20450), ('conservative', 16525), ('liberal', 14779), ('labour', 13701), ('—', 12993), ('1', 12282), ('2', 10135), ('conservative hold', 9729), ('total valid votes', 9101), ('labour hold', 8852), ('3', 8608), ('4', 7962), ('0', 7898), ('5', 6839), ('6', 6541), ('–', 6492), ('-', 5925), ('new democratic', 5801)]
+postings_length_avg: 2.03
+postings_length_max: 51513
+postings_length_p99: 13
+values_appearing_in_only_1_column: 2005064
