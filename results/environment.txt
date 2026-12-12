@@ -1,0 +1,9 @@
+java.version=26.0.1
+os=Windows 11 10.0
+cores=8
+max_heap_MiB=11264
+lucene=10.5.0
+seed=42
+queries=200
+reps=3
+sizes=[10000, 50000, 100000, 0]

@@ -1,0 +1,6 @@
+k,queries,queries_with_results,avg_top1_containment,avg_mean_containment_topk,pct_queries_top1_containment_ge_0.5,pct_queries_top1_containment_ge_0.8
+1,200,185,0.6419,0.6419,60.0000,41.5000
+5,200,185,0.6419,0.5631,60.0000,41.5000
+10,200,185,0.6419,0.5297,60.0000,41.5000
+50,200,185,0.6419,0.4638,60.0000,41.5000
+100,200,185,0.6419,0.4413,60.0000,41.5000
