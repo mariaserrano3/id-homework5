@@ -16,7 +16,7 @@ are found by merging the sorted postings lists (`TermsEnum` / `PostingsEnum`) of
 | Latency (k = 10) | median 0.35 ms · mean 4.78 ms · p95 25.4 ms |
 | Speed-up vs. brute force | 49.9× – 99.0× |
 
-Full report: [`docs/Homework5_Report_Serrano.pdf`](docs/Homework5_Report_Serrano.pdf) · slides: [`docs/Homework5_Slides_Serrano.pptx`](docs/Homework5_Slides_Serrano.pptx).
+Full report: [`docs/Homework5_Report_MaríaSerrano.pdf`](docs/Homework5_Report_MaríaSerrano.pdf) · slides: [`docs/Homework5_Slides_MaríaSerrano.pptx`](docs/Homework5_Slides_MaríaSerrano.pptx).
 
 ## Repository layout
 ```
