@@ -1,6 +1,6 @@
 # Joinable Table Search with MergeList on Apache Lucene
 
-Homework 5 – *Ingegneria dei Dati* (Prof. Paolo Merialdo), December 2026.
+Homework 5 – *Ingegneria dei Dati* (Prof. Paolo Merialdo), 13 December 2026.
 Author: María Serrano Vallejera (student ID 675417) – individual submission.
 
 Implementation of the **MergeList** algorithm for **Joinable Table Search** on top of **Apache Lucene 10.5**,
